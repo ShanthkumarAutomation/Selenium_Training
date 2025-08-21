@@ -1,0 +1,17 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+
+<suite name="TestSuite" thread-count="3" parallel="methods">
+   <test name = "test1">
+      <groups>
+         <run>
+            <include name = "smoketest" />
+            <exclude name = "sanitytest" />
+         </run>
+      </groups>
+      <classes>
+         <class name = "pk_Group_Include_Exclude.DragDrop_Example"/>
+         <class name = "pk_Group_Include_Exclude.DropDown_Example"/>
+         <class name = "pk_Group_Include_Exclude.WebOrder_Login"/>
+      </classes>
+   </test>
+</suite>

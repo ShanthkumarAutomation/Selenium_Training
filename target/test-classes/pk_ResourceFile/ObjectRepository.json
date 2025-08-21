@@ -1,0 +1,6 @@
+{
+"Web_URL":"http://secure.smartbearsoftware.com/samples/TestComplete11/WebOrders/Login.aspx",
+"id_Login":"ctl00_MainContent_login_button",
+"id_UserName":"ctl00_MainContent_username",
+"id_UserPass":"ctl00_MainContent_password"
+}
